@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+.gradle/
+__pycache__/
+*.db
+*.bak
+*.apk
+*.token
+*.keystore
+*.jks
+fcm.json
+google-services.json
+.env
+data/
+secrets/
+dotandroid/

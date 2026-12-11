@@ -1,0 +1,6 @@
+{
+  "appId": "cloud.perichiquito.banco",
+  "appName": "Mi banco",
+  "webDir": "www",
+  "server": { "url": "https://banco.perichiquito.cloud", "cleartext": false }
+}
